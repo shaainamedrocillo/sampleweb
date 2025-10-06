@@ -1,0 +1,106 @@
+
+body {
+ font-family: Arial, sans-serif;
+ margin: 0;
+ padding: 0;
+ background-color: #ee92ee;
+ color: #0f040e;
+ line-height: 1.6;
+}
+
+header {
+ background: #8d76e8; 
+ color: #aa0000;
+ padding-top: 15px;
+ padding-bottom: 15px;
+ border-bottom: 3px solid #0a0403;
+}
+
+nav {
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ padding: 0 20px;
+}
+
+nav ul {
+ padding: 0;
+ list-style: none;
+}
+
+nav li {
+ display: inline;
+ margin-left: 20px;
+}
+
+nav a {
+ color: #0d0808;
+ text-decoration: none;
+ font-size: 18px;
+}
+.logo-container {
+  background-color: #f0f0f0;
+  padding: 10px;
+  text-align: left; 
+}
+
+.logo {
+  height: 50px; 
+  vertical-align: middle;
+}
+.about-me {
+ padding: 20px;
+ display: flex;
+ align-items: center;
+}
+
+.profile-image {
+ width: 200px;
+ height: 200px;
+ border-radius: 50%;
+ overflow: hidden;
+ margin-right: 30px;
+ background-color: #D8DAF1; 
+}
+
+.profile-image img {
+ width: 100%;
+ height: auto;
+ display: block;
+}
+
+.about-content {
+ flex: 1;
+}
+
+.hobbies {
+ background: #fff;
+ padding: 20px;
+ margin-top: 20px;
+}
+
+.hobbies-list ul {
+ padding: 0;
+ list-style: none;
+}
+
+.hobbies-list li {
+ padding: 5px 0;
+ border-bottom: 1px dotted #333;
+}
+
+/* Contact Section Styles */
+.contact {
+ padding: 20px;
+ margin-top: 20px;
+ background: #f0f0f0;
+}
+
+/* Footer Styles */
+footer {
+ text-align: center;
+ padding: 20px;
+ background: #333;
+ color: #fff;
+ margin-top: 30px;
+}
